@@ -43,24 +43,24 @@ opublikować pliki na dowolnym hostingu.
 └── README.md
 ```
 
-## ✅ Do uzupełnienia przez właścicielkę
+## ✅ Dane na stronie
 
-W kodzie oznaczyłem te miejsca komentarzem `UZUPEŁNIJ`:
+Uzupełnione prawdziwymi danymi gabinetu:
 
-1. **Telefon** — w pasku górnym oraz w sekcji „Kontakt”
-   (obecnie `+48 000 000 000`).
-2. **Adres** — dokładna ulica gabinetu w Łodzi (sekcja „Kontakt”).
-3. **E-mail** — obecnie przykładowy `kontakt@tatianafrieze.pl`.
-4. **Zdjęcia** — w sekcji „O mnie” i „Galeria” użyto tymczasowych zdjęć
-   poglądowych (Unsplash). Warto podmienić je na prawdziwe zdjęcia gabinetu,
-   zabiegów i efektów. Wystarczy zmienić adresy `src="..."` na własne pliki
-   (np. umieszczone w `assets/img/`).
-5. **Opinie** — recenzje w sekcji „Opinie” to **przykłady**. Zastąp je
-   prawdziwymi opiniami Klientek (np. z Google lub Facebooka).
-6. **Cennik** — opcjonalnie można dodać ceny do kafelków zabiegów.
+- **Adres:** ul. Kwiatowa 10, 94-238 Łódź (z mapą Google)
+- **Telefon:** 668 201 284 (klikalny, z przyciskiem „Zadzwoń”)
+- **E-mail:** tatianafrieze@interia.pl
+- **Opinie:** 3 prawdziwe recenzje z Google
+- **Zabieg sygnaturowy:** masaż Kobido (wyróżniony w ofercie i „O mnie”)
 
-> Mapa pokazuje obecnie ogólnie Łódź. Po wpisaniu dokładnego adresu można
-> podmienić adres w `<iframe>` mapy na konkretną lokalizację.
+## 📸 Co warto jeszcze podmienić
+
+1. **Zdjęcia** — w sekcji „O mnie” i „Galeria” użyto tymczasowych zdjęć
+   poglądowych (Unsplash). Warto wstawić prawdziwe zdjęcia gabinetu, zabiegów
+   i efektów — wystarczy zmienić adresy `src="..."` na własne pliki
+   (np. w katalogu `assets/img/`).
+2. **Cennik** — opcjonalnie można dodać ceny do kafelków zabiegów.
+3. **Rezerwacja online** — w razie potrzeby można podpiąć np. Booksy.
 
 ## 🚀 Jak opublikować
 

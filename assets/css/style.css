@@ -439,6 +439,19 @@ a.topbar__item:hover { color: var(--gold); }
   transform: translateY(-8px);
   box-shadow: var(--shadow-md);
 }
+.card--feature {
+  background: linear-gradient(160deg, #fff 0%, var(--blush-soft) 100%);
+  border-color: var(--blush);
+  position: relative;
+}
+.card--feature::before {
+  content: "★";
+  position: absolute;
+  top: 20px; right: 22px;
+  color: var(--gold);
+  font-size: 1rem;
+}
+.card__tag--feature { background: var(--gold); color: #fff; }
 .card__icon {
   font-size: 1.9rem;
   width: 60px; height: 60px;
@@ -659,6 +672,16 @@ a.topbar__item:hover { color: var(--gold); }
 }
 .footer__social a:hover { background: var(--gold); transform: translateY(-3px); }
 .footer__social svg { width: 17px; height: 17px; fill: var(--cream); }
+.footer__contactline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px 32px;
+  padding: 26px 0 4px;
+  font-size: 0.9rem;
+}
+.footer__contactline a { transition: color 0.25s; }
+.footer__contactline a:hover { color: var(--gold); }
 .footer__bottom { text-align: center; padding: 22px 0; font-size: 0.82rem; }
 
 /* ----- Back to top ----- */
